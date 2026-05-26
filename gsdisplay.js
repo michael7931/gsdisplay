@@ -2,7 +2,7 @@
 // @name         Google Search时间语言直显
 // @description  标准流式平铺，完美左对齐 Google 搜索框左边缘
 // @author       michael
-// @namespace    https://github.com/BettyJJ
+// @namespace    https://github.com/michael7931
 // @version      0.9
 // @include      http://*.google.*/search*
 // @include      https://*.google.*/search*
